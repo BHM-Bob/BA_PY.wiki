@@ -11,7 +11,7 @@ pip install --upgrade mbapy
 ```
 
 # Contains
-## base
+## [[base]]
 Some global utils in this package, most of them are also for users.
 ## web
 Some web-crawlers utils, small warps for BeautifulSoup and selenium.
