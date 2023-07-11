@@ -23,3 +23,5 @@ Some plot tools, mainly contains pandas.dataFrame tools for plot and some plot u
 Some stats functions, most of them are just import form scipy and warps for scipy to make data transformation same as mabpy style.
 ## [[dl_torch]]
 Some pytorch utils and some models.
+## [[paper]]
+Some scientific paper utils, including parsing RIS, downloading pdf by title or doi through sci-hub, search through baidu-xueshu, extract specific section from a sci-paper and so on.
